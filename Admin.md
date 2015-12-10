@@ -35,7 +35,7 @@ Admin record has the following attributes:
 * **reset_password_token** holds token for the administrator's reset password.
 * **reset_password_sent_at** displays the date and time when the reset password token was sent.
 * **remember_created_at** displays the date and time an administrator's password was saved into the system.
-* **sign_in_count** displays the number of times a administrator logs in. It is a required field and has a default value of zero.
+* **sign_in_count** displays the number of times an administrator logs in. It is a required field and has a default value of zero.
 * **current_sign_in_at** displays the current sign in date and time of an administrator.
 * **last_sign_in_at** displays the last sign in date and time of an administrator.
 * **current_sign_in_ip** displays the IP address of the administrator who is currently signed into the system.
