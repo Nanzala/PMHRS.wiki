@@ -48,4 +48,4 @@ Admin record has the following attributes:
 * **unlocked_token** shows the token of an unlocked administrator's account.
 * **locked_at** displays the date and time the administrator's account is locked.
 * **created_at** displays date and time an new administrator's account is created.
-* **updated_at** displays date and time changes to an administrator's account have been made.
+* **updated_at** displays date and time changes that have been made to an administrator's account.
