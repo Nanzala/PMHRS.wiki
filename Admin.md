@@ -1,12 +1,12 @@
-The 'Admin' entity holds the records of the system administrators of the different hospitals in the PHMRS system.
+The **Admin** entity holds the records of the system administrators of the different hospitals in the PHMRS system.
 
 It oversees, manages and coordinates any issues that the various hospitals experience whilst using the system.
 
-A admin record has the attributes shown:
+Admin record has the following attributes:
 
 | **Attribute** | **Datatype** |
 | -----------:| :----------|
-| id | serial, PRIMARY KEY |
+| admin_id | serial, PRIMARY KEY |
 | name | text, NOT NULL |
 | email | text, NOT NULL, DEFAULT '' |
 | encrypted_password | text, NOT NULL, DEFAULT '' |
@@ -28,7 +28,7 @@ A admin record has the attributes shown:
 | created_at | timestamp without time zone, NOT NULL |
 | updated_at | timestamp without time zone, NOT NULL |
 
-* **id** is the unique code which identifies the administrator of a given hospital across the entire system. This is a required field. It is unique and it is also an auto-incremented field.
+* **admin_id** is the unique code which identifies the administrator of a given hospital across the entire system. This is a required field. It is unique and it is also an auto-incremented field.
 * **name** is a hospital's administrator's name. It is a required field.
 * **email** is the administrator's email address. It is a required field and it's default value is an empty space.
 * **encrypted_password** holds the encrypted password of the administrator. It is a required field and it's default value is an empty space.
