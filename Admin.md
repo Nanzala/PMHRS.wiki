@@ -47,5 +47,5 @@ Admin record has the following attributes:
 * **failed_attempts** shows the number of failed attempted logins of an administrator.
 * **unlocked_token** shows the token of an unlocked administrator's account.
 * **locked_at** displays the date and time the administrator's account is locked.
-* **created_at** displays date and time an new administrator's account is created.
+* **created_at** displays date and time a new administrator's account is created.
 * **updated_at** displays date and time changes that have been made to an administrator's account.
